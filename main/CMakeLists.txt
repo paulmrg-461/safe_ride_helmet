@@ -1,0 +1,27 @@
+idf_component_register(
+    SRCS
+        "main.cpp"
+        "application/DetectionOrchestrator.cpp"
+        "application/PotholeDetector.cpp"
+        "application/PersonDetector.cpp"
+        "infrastructure/TFLiteRunner.cpp"
+        "infrastructure/CameraDriver.cpp"
+        "infrastructure/FramePreprocessor.cpp"
+        "infrastructure/GPIODriver.cpp"
+        "presentation/AlertStateMachine.cpp"
+        "models/pothole_model.cc"
+        "models/person_model.cc"
+    INCLUDE_DIRS
+        "."
+        "domain"
+        "application"
+        "infrastructure"
+        "presentation"
+        "models"
+    REQUIRES
+        esp32-camera
+        tflite-micro
+        esp_psram
+        driver
+        freertos
+)

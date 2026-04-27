@@ -1,0 +1,31 @@
+# ESP-IDF build artifacts
+build/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+
+# Managed components cache
+managed_components/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model binaries (replaced at build time via xxd/tflite conversion)
+main/models/*.tflite
+main/models/*.bin
+
+# Secrets / keys
+*.pem
+*.key
